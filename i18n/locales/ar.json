@@ -1,0 +1,1636 @@
+{
+  "AgplGithubBadge": {
+    "label": "رخصة AGPL · مفتوح المصدر"
+  },
+  "ApiKeyModal": {
+    "created": "تم الإنشاء",
+    "expires": "تنتهي",
+    "expiresIn": "تنتهي بعد",
+    "expiresInPlaceholder": "اختر تاريخاً",
+    "keyCreated": "تم إنشاء مفتاح API بنجاح",
+    "keyWarning": "تأكد من نسخ هذا المفتاح الآن. لن تتمكن من رؤيته مرة أخرى. يجب استخدام المفتاح بحذر لأن الآخرين قد ينتحلون شخصيتك إذا فقد المفتاح.",
+    "lastUsed": "آخر استخدام",
+    "title": "إنشاء مفتاح API"
+  },
+  "ApiKeysCard": {
+    "title": "مفاتيح API",
+    "unnamed": "بدون اسم"
+  },
+  "AuditLogModal": {
+    "changes": "التغييرات",
+    "createdAt": "تم الإنشاء في",
+    "deletedField": "حقل محذوف",
+    "deletedFieldChanged": "تم تغيير القيمة في حقل تم حذفه منذ ذلك الحين.",
+    "emptyHistory": "لا يتوفر سجل تغييرات لهذا الإدخال.",
+    "entity": "العنصر",
+    "entityId": "معرف العنصر",
+    "event": "الحدث",
+    "eventAt": "{event} في {date}",
+    "eventData": "بيانات الحدث",
+    "noValue": "لا توجد قيمة",
+    "relationsAdded": "تمت إضافة {field}",
+    "relationsDeleted": "تمت إزالة {field}",
+    "title": "تفاصيل سجل التدقيق",
+    "titleHistory": "سجل التغييرات",
+    "unchangedLines": "{count, plural, zero {# سطر غير متغير} one {# سطر غير متغير} two {# سطرين غير متغيرين} few {# أسطر غير متغيرة} many {# سطراً غير متغير} other {# سطر غير متغير}}",
+    "userId": "المستخدم"
+  },
+  "AuditLogsCard": {
+    "searchTooltip": "البحث حسب معرف العنصر",
+    "title": "سجلات التدقيق"
+  },
+  "BlogPostPage": {
+    "relatedArticles": "مقالات ذات صلة"
+  },
+  "BrowserFrame": {
+    "live": "مباشر",
+    "open": "فتح"
+  },
+  "Common": {
+    "actions": {
+      "add": "إضافة",
+      "addCustomField": "إضافة حقل",
+      "approve": "موافقة",
+      "back": "رجوع",
+      "cancel": "إلغاء",
+      "clear": "مسح",
+      "close": "إغلاق",
+      "collapse": "طي",
+      "contact": "اتصل",
+      "continue": "متابعة",
+      "continueSetup": "متابعة الإعداد",
+      "copy": "نسخ إلى الحافظة",
+      "create": "إنشاء",
+      "delete": "حذف",
+      "deleteCustomFields": "حذف الحقل",
+      "discard": "تجاهل",
+      "edit": "تعديل",
+      "editCustomFields": "تعديل الحقل",
+      "expand": "توسيع",
+      "labelData": "البيانات",
+      "labelHistory": "السجل",
+      "labelNotes": "ملاحظات",
+      "loadMore": "تحميل المزيد",
+      "open": "فتح",
+      "openApp": "فتح التطبيق",
+      "openFullPage": "فتح الصفحة كاملة",
+      "readMore": "عرض المزيد",
+      "refresh": "تحديث",
+      "reset": "إعادة تعيين",
+      "save": "حفظ",
+      "scheduleDemo": "جدولة عرض توضيحي",
+      "showAll": "عرض الكل",
+      "showFewer": "عرض أقل",
+      "showHistory": "عرض السجل",
+      "showMasterData": "عرض البيانات",
+      "showNotes": "عرض الملاحظات",
+      "showSideBySide": "عرض كليهما",
+      "signIn": "تسجيل الدخول",
+      "submit": "إرسال",
+      "update": "تحديث",
+      "view": "عرض"
+    },
+    "ariaLabels": {
+      "close": "إغلاق",
+      "closeMenu": "إغلاق القائمة",
+      "dataTable": "جدول البيانات",
+      "dragToMove": "اسحب للتحريك",
+      "footer": "تذييل الصفحة",
+      "mainContent": "المحتوى الرئيسي",
+      "navigation": "التنقل",
+      "nothingFound": "لم يتم العثور على شيء",
+      "openMenu": "فتح القائمة",
+      "profileActions": "إجراءات الملف الشخصي",
+      "profileAndActions": "الملف الشخصي والإجراءات",
+      "selectOption": "اختر خياراً",
+      "switchToCardView": "التبديل إلى عرض البطاقات",
+      "switchToKanbanView": "التبديل إلى عرض كانبان",
+      "switchToKanbanViewDisabled": "أضف حقلاً مخصصاً للاختيار منفرداً لتمكين عرض كانبان",
+      "switchToTableView": "التبديل إلى عرض الجدول",
+      "themeSwitcher": "مبدل السمة",
+      "tooltipAdd": "إضافة",
+      "tooltipFields": "المظهر",
+      "tooltipFilters": "عوامل التصفية",
+      "tooltipGroupBy": "تجميع حسب",
+      "tooltipSearch": "بحث",
+      "tooltipSort": "ترتيب"
+    },
+    "assigneeGuard": {
+      "message": "يجب عليك تعيين نفسك لهذا العنصر. يرجى ملاحظة أنه يمكنك فقط عرض العناصر المعينة لك.",
+      "title": "عدم وجود تعيين"
+    },
+    "avatarUrl": "الصورة الشخصية",
+    "avatarUrlDescription": "يمكنك اختيارياً تقديم رابط لصورة سيتم استخدامها كصورتك الشخصية. يجب أن تكون الصورة متاحة للعامة.",
+    "backToProdCta": "العودة إلى الصفحة الرئيسية",
+    "benjamin": {
+      "name": "بنجامين فاغنر",
+      "title": "المؤسس @ Customermates"
+    },
+    "city": "المدينة",
+    "colors": {
+      "default": "أزرق",
+      "destructive": "أحمر",
+      "info": "سماوي",
+      "secondary": "رمادي",
+      "success": "أخضر",
+      "warning": "أصفر"
+    },
+    "company": "الشركة",
+    "country": "الدولة",
+    "currencies": {
+      "aed": "درهم إماراتي",
+      "aud": "دولار أسترالي",
+      "brl": "ريال برازيلي",
+      "cad": "دولار كندي",
+      "chf": "فرنك سويسري",
+      "cny": "يوان صيني",
+      "czk": "كرونة تشيكية",
+      "dkk": "كرونة دنماركية",
+      "eur": "يورو",
+      "gbp": "جنيه إسترليني",
+      "hkd": "دولار هونغ كونغ",
+      "huf": "فورنت مجري",
+      "ils": "شيكل إسرائيلي",
+      "inr": "روبية هندية",
+      "jpy": "ين ياباني",
+      "krw": "وون كوري جنوبي",
+      "mxn": "بيزو مكسيكي",
+      "nok": "كرونة نرويجية",
+      "nzd": "دولار نيوزيلندي",
+      "pln": "زلوتي بولندي",
+      "sar": "ريال سعودي",
+      "sek": "كرونة سويدية",
+      "sgd": "دولار سنغافوري",
+      "try": "ليرة تركية",
+      "twd": "دولار تايواني",
+      "usd": "دولار أمريكي",
+      "zar": "راند جنوب أفريقي"
+    },
+    "currency": "العملة",
+    "customColumn": {
+      "deleteMessage": "هل أنت متأكد من رغبتك في حذف هذا العمود؟ لا يمكن التراجع عن هذا الإجراء.",
+      "deleteTitle": "حذف العمود"
+    },
+    "customColumnTypes": {
+      "currency": "عملة",
+      "date": "تاريخ",
+      "dateRange": "نطاق تاريخ",
+      "dateTime": "التاريخ والوقت",
+      "dateTimeRange": "نطاق التاريخ والوقت",
+      "email": "البريد الإلكتروني",
+      "link": "رابط",
+      "phone": "الهاتف",
+      "plain": "نص",
+      "singleSelect": "اختيار منفرد"
+    },
+    "dark": "مظلم",
+    "datePresets": {
+      "endTime": "وقت الانتهاء",
+      "in2Weeks": "بعد أسبوعين",
+      "in3Days": "بعد 3 أيام",
+      "inAMonth": "بعد شهر",
+      "inAWeek": "بعد أسبوع",
+      "inAYear": "بعد عام",
+      "next7Days": "الأيام السبعة القادمة",
+      "next30Days": "الأيام الثلاثون القادمة",
+      "nextMonth": "الشهر القادم",
+      "nextWeek": "الأسبوع القادم",
+      "startTime": "وقت البدء",
+      "thisMonth": "هذا الشهر",
+      "thisWeek": "هذا الأسبوع",
+      "today": "اليوم",
+      "tomorrow": "غداً"
+    },
+    "de": "الألمانية",
+    "default": "افتراضي",
+    "defaultColor": "اللون الافتراضي",
+    "defaultData": {
+      "todo": {
+        "columnLabel": "الحالة",
+        "name": "مهمتي الأولى",
+        "states": {
+          "archived": "مؤرشف",
+          "blocked": "محظور",
+          "done": "منجز",
+          "inProgress": "قيد التقدم",
+          "onHold": "معلق",
+          "open": "مفتوح"
+        }
+      }
+    },
+    "deleteConfirmation": {
+      "message": "هل أنت متأكد من رغبتك في حذف هذا العنصر؟ لا يمكن التراجع عن هذا الإجراء.",
+      "messageWithName": "هل أنت متأكد من رغبتك في حذف \"{name}\"؟ لا يمكن التراجع عن هذا الإجراء.",
+      "title": "تأكيد الحذف"
+    },
+    "email": "البريد الإلكتروني",
+    "en": "الإنجليزية",
+    "errors": {
+      "apiKeyMaxExpiration": "لا يمكن أن يتجاوز انتهاء صلاحية مفتاح API 365 يوماً",
+      "contactNotFound": "لم يتم العثور على معرف جهة الاتصال أو لا يمكن الوصول إليه.",
+      "customColumnNotFound": "لم يتم العثور على معرف العمود المخصص أو لا يمكن الوصول إليه. الأعمدة المتاحة: {validValues}.",
+      "customFieldInvalidCurrency": "قيمة العملة غير صالحة. يجب أن تكون رقماً صالحاً.",
+      "customFieldInvalidDate": "قيمة التاريخ غير صالحة. يجب أن تكون بتنسيق ISO 8601 (مثال: 2024-01-15) أو تنسيق datetime (مثال: 2024-01-15T00:00:00Z).",
+      "customFieldInvalidDateRange": "نطاق التاريخ غير صالح. يجب أن يكون تاريخين بتنسيق ISO 8601 مفصولين بفاصلة، مع تاريخ بدء يساوي أو يسبق تاريخ الانتهاء (مثال: 2024-01-15,2024-01-22).",
+      "customFieldInvalidDateTime": "قيمة التاريخ والوقت غير صالحة. يجب أن تكون بتنسيق ISO 8601 مع الوقت (مثال: 2024-01-15T10:30:00Z).",
+      "customFieldInvalidDateTimeRange": "نطاق التاريخ والوقت غير صالح. يجب أن يكون تاريخين ووقتين بتنسيق ISO 8601 مفصولين بفاصلة، مع تاريخ بدء يساوي أو يسبق تاريخ الانتهاء (مثال: 2024-01-15T09:00:00Z,2024-01-15T17:00:00Z).",
+      "customFieldInvalidEmail": "قيمة البريد الإلكتروني غير صالحة. يجب أن يكون بتنسيق عنوان بريد إلكتروني صحيح (مثال: user@example.com). لعناوين متعددة، افصل بينها بفواصل (مثال: user1@example.com, user2@example.com).",
+      "customFieldInvalidPhone": "قيمة الهاتف غير صالحة. يجب أن تكون بتنسيق E.164 (مثال: +491234567890). لأرقام متعددة، افصل بينها بفواصل (مثال: +491234567890, +499876543210).",
+      "customFieldInvalidSingleSelect": "قيمة الاختيار المنفرد غير صالحة. يجب أن تكون أحد الخيارات المسموحة: {validValues}.",
+      "customFieldInvalidUrl": "قيمة URL غير صالحة. يجب أن تكون بتنسيق URL صحيح (مثال: https://example.com). لعناوين متعددة، افصل بينها بفواصل (مثال: https://example.com, https://example.org).",
+      "dealNotFound": "لم يتم العثور على معرف الصفقة أو لا يمكن الوصول إليه.",
+      "emailAlreadyExists": "يوجد حساب بالفعل بهذا البريد الإلكتروني",
+      "emailMismatch": "يجب أن تتطابق عناوين البريد الإلكتروني",
+      "emailNotVerified": "البريد الإلكتروني غير موثق",
+      "filterBetweenInvalidArrayLength": "عامل التشغيل 'بين' يتطلب مصفوفة تحتوي على عنصرين بالضبط.",
+      "generic": "حدث خطأ",
+      "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+      "invalidFilterField": "لم يتم العثور على حقل التصفية أو لا يمكن الوصول إليه. الحقول المتاحة: {validValues}.",
+      "invalidSortField": "لم يتم العثور على حقل الفرز أو لا يمكن الوصول إليه.",
+      "llmApiKeyInvalid": "مفتاح API غير صالح. يرجى التحقق من مفتاحك والمحاولة مرة أخرى.",
+      "notesExceedsMaxLength": "يتجاوز محتوى الملاحظات الحد الأقصى للطول",
+      "notesInvalidFormat": "تنسيق الملاحظات غير صالح. يجب أن يكون بتنسيق JSON صالح لـ Tiptap أو نص Markdown",
+      "organizationNotFound": "لم يتم العثور على معرف المؤسسة أو لا يمكن الوصول إليه.",
+      "passwordInvalid": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل وتحتوي على حرف كبير واحد على الأقل، وحرف صغير واحد، ورقم واحد، وحرف خاص واحد",
+      "passwordMismatch": "يجب أن تتطابق كلمات المرور",
+      "roleSystemRequired": "يجب أن يكون مستخدم واحد على الأقل مسؤول نظام",
+      "serviceNotFound": "لم يتم العثور على معرف الخدمة أو لا يمكن الوصول إليه.",
+      "taskNameCannotBeChangedForSystemTasks": "لا يمكن تغيير اسم المهام النظامية",
+      "taskNotFound": "لم يتم العثور على معرف المهمة أو لا يمكن الوصول إليه.",
+      "taskOnlyCustomTasksCanBeDeleted": "يمكن حذف المهام المخصصة فقط",
+      "termsNotAgreed": "يجب عليك الموافقة على الشروط والأحكام",
+      "urlInvalidProtocol": "قيمة URL غير صالحة. يرجى التحقق من التنسيق.",
+      "userNotFound": "لم يتم العثور على معرف المستخدم أو لا يمكن الوصول إليه.",
+      "widgetDealAggregationNotAllowedForTask": "أنواع تجميع الصفقات غير مسموحة لعنصر نوع المهمة",
+      "widgetDealFiltersNotAllowedForDealEntityType": "عوامل تصفية الصفقات غير مسموحة عندما يكون نوع العنصر هو صفقة",
+      "widgetDealQuantityOnlyForService": "تجميع كمية الصفقة مسموح به فقط لنوع عنصر الخدمة",
+      "widgetGroupByCustomColumnIdRequired": "معرف العمود المخصص مطلوب عند التجميع حسب عمود مخصص",
+      "widgetGroupByEntityTypeNotAllowedForCount": "التجميع حسب نوع العنصر نفسه غير مسموح عندما يكون نوع التجميع هو العدد",
+      "widgetGroupByTypeMustMatchEntityType": "يجب أن يتطابق نوع التجميع مع نوع عنصر المخطط",
+      "widgetTaskCanOnlyGroupByCustomColumn": "يمكن تجميع المهام حسب الأعمدة المخصصة فقط، وليس حسب أنواع العناصر"
+    },
+    "events": {
+      "company": {
+        "updated": "تم تحديث الشركة"
+      },
+      "contact": {
+        "created": "تم إنشاء جهة الاتصال",
+        "deleted": "تم حذف جهة الاتصال",
+        "updated": "تم تحديث جهة الاتصال"
+      },
+      "custom_column": {
+        "created": "تم إنشاء العمود المخصص",
+        "deleted": "تم حذف العمود المخصص",
+        "updated": "تم تحديث العمود المخصص"
+      },
+      "deal": {
+        "created": "تم إنشاء الصفقة",
+        "deleted": "تم حذف الصفقة",
+        "updated": "تم تحديث الصفقة"
+      },
+      "organization": {
+        "created": "تم إنشاء المؤسسة",
+        "deleted": "تم حذف المؤسسة",
+        "updated": "تم تحديث المؤسسة"
+      },
+      "role": {
+        "created": "تم إنشاء الدور",
+        "deleted": "تم حذف الدور",
+        "updated": "تم تحديث الدور"
+      },
+      "service": {
+        "created": "تم إنشاء الخدمة",
+        "deleted": "تم حذف الخدمة",
+        "updated": "تم تحديث الخدمة"
+      },
+      "task": {
+        "created": "تم إنشاء المهمة",
+        "deleted": "تم حذف المهمة",
+        "updated": "تم تحديث المهمة"
+      },
+      "user": {
+        "registered": "تم تسجيل المستخدم",
+        "updated": "تم تحديث المستخدم"
+      },
+      "webhook": {
+        "created": "تم إنشاء Webhook",
+        "deleted": "تم حذف Webhook",
+        "updated": "تم تحديث Webhook"
+      }
+    },
+    "filters": {
+      "activeFilters": "عوامل التصفية النشطة",
+      "apply": "تطبيق",
+      "clearAll": "مسح الكل",
+      "closeFilters": "إغلاق عوامل التصفية",
+      "daysPlaceholder": "أيام",
+      "daysPreset": "{count, plural, zero {0 يوم} one {يوم واحد} two {يومان} few {# أيام} many {# يوماً} other {# يوم}}",
+      "daysSuffix": "أيام",
+      "editCurrent": "تحرير عوامل التصفية",
+      "fields": {
+        "assignedUserId": "معين إلى",
+        "contactIds": "جهة الاتصال",
+        "createdAt": "تم الإنشاء في",
+        "dealIds": "الصفقة",
+        "emails": "البريد الإلكتروني",
+        "event": "الحدث",
+        "organizationIds": "المؤسسة",
+        "serviceIds": "الخدمة",
+        "status": "الحالة",
+        "taskIds": "المهمة",
+        "updatedAt": "تم التحديث في",
+        "userIds": "معين إلى"
+      },
+      "filterBy": "تصفية حسب {field}",
+      "filterCount": "{count} من عوامل التصفية",
+      "noFilters": "لم يتم تطبيق أي عوامل تصفية",
+      "openFilters": "فتح عوامل التصفية",
+      "operators": {
+        "between": "بين",
+        "contains": "يحتوي",
+        "equals": "=",
+        "gt": ">",
+        "gte": "≥",
+        "hasNone": "لا يحتوي على أي",
+        "hasSome": "يحتوي على بعض",
+        "in": "في",
+        "inLastDays": "في آخر",
+        "isNotNull": "ليس فارغاً",
+        "isNull": "فارغ",
+        "lt": "<",
+        "lte": "≤",
+        "notIn": "ليس في"
+      },
+      "presets": {
+        "add": "حفظ كإعداد مسبق...",
+        "cancelEditing": "إلغاء",
+        "clearPreset": "مسح الإعداد المسبق",
+        "createOrUpdate": "إنشاء أو تحديث الإعداد المسبق",
+        "deleteConfirm": "هل أنت متأكد من رغبتك في حذف عامل التصفية المحفوظ هذا؟",
+        "label": "إعداد مسبق",
+        "namePlaceholder": "اسم الإعداد المسبق",
+        "new": "+ إنشاء عامل تصفية جديد",
+        "none": "لا يوجد إعداد مسبق",
+        "select": "عوامل التصفية المحفوظة"
+      },
+      "selectOperator": "اختر شرطاً...",
+      "title": "عوامل التصفية"
+    },
+    "firstName": "الاسم الأول",
+    "imageAlt": {
+      "avatar": "الصورة الشخصية لـ {name}",
+      "background": "نمط الخلفية",
+      "countryFlag": "علم {country}",
+      "feature": "رسم توضيحي لميزة {feature}",
+      "hero": "صورة رئيسية لصفحة {page}",
+      "logo": "شعار Customermates",
+      "mission": "رسم توضيحي لمهمة {mission}",
+      "providerIcon": "أيقونة تسجيل الدخول لـ {provider}"
+    },
+    "inputs": {
+      "add": "إضافة",
+      "addOption": "إضافة \"{value}\"",
+      "address": "العنوان",
+      "aggregationType": "المقياس",
+      "agreeToTerms": "أوافق على الشروط والأحكام",
+      "amount": "المبلغ",
+      "apiKey": "مفتاح API",
+      "assignedUserId": "المستخدم المعين",
+      "avatarUrl": "رابط الصورة الشخصية",
+      "city": "المدينة",
+      "company": "الشركة",
+      "confirmEmail": "تأكيد البريد الإلكتروني",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "contactIds": "جهات الاتصال",
+      "country": "الدولة",
+      "currency": "العملة",
+      "customFieldValues": "الحقول المخصصة",
+      "dealIds": "الصفقات",
+      "description": "الوصف",
+      "displayLanguage": "لغة العرض",
+      "displayOptions": {
+        "barColors": "ألوان الأعمدة",
+        "displayType": "نوع العرض",
+        "groupBy": "تجميع حسب",
+        "horizontal": "عرض أفقي",
+        "reverseXAxis": "عكس المحور السيني",
+        "reverseYAxis": "عكس المحور الصادي",
+        "showFilters": "إظهار عوامل التصفية",
+        "showLegend": "إظهار الإيضاح",
+        "useGroupColors": "استخدام ألوان الخيارات",
+        "vertical": "عرض عمودي"
+      },
+      "displayType": "نوع العرض",
+      "email": "البريد الإلكتروني",
+      "emails": "البريد الإلكتروني",
+      "emptyContent": "لم يتم العثور على نتائج",
+      "endDate": "تاريخ الانتهاء",
+      "entityType": "العنصر",
+      "events": "الأحداث",
+      "expiresIn": "تنتهي في",
+      "feedback": "ملاحظات",
+      "firstName": "الاسم الأول",
+      "formattingLocale": "لغة التنسيق",
+      "groupByValue": "التجميع",
+      "inviteLink": "رابط الدعوة",
+      "isTemplate": "مشاركة كقالب للمستخدمين الآخرين في مؤسستك",
+      "label": "التسمية",
+      "lastName": "اسم العائلة",
+      "message": "الرسالة",
+      "name": "الاسم",
+      "options": {
+        "allowMultiple": "السماح بعدة خيارات",
+        "color": "اللون",
+        "currency": "العملة",
+        "displayFormat": "التنسيق"
+      },
+      "organizationId": "المؤسسة",
+      "organizationIds": "المؤسسات",
+      "pageSize": "حجم الصفحة",
+      "password": "كلمة المرور",
+      "permissions": {
+        "api": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "auditLog": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "company": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "contacts": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "deals": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "organizations": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "services": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "tasks": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "users": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        },
+        "widgets": {
+          "canManage": "حقوق الإدارة",
+          "readAccess": "حقوق القراءة"
+        }
+      },
+      "phone": "الهاتف",
+      "phones": "الهاتف",
+      "postalCode": "الرمز البريدي",
+      "presetId": "عوامل التصفية المحفوظة",
+      "provider": "المزود",
+      "rememberMe": "تذكرني",
+      "roleId": "الدور",
+      "secret": "المفتاح السري",
+      "serviceIds": "الخدمات",
+      "services": "الخدمات",
+      "startDate": "تاريخ البدء",
+      "state": "الولاية/المحافظة",
+      "status": "الحالة",
+      "street": "الشارع",
+      "taskIds": "المهام",
+      "template": "القالب",
+      "theme": "السمة",
+      "title": "العنوان",
+      "type": "النوع",
+      "url": "الرابط",
+      "userIds": "معين إلى"
+    },
+    "label": "التسمية",
+    "language": "اللغة",
+    "lastName": "اسم العائلة",
+    "light": "فاتح",
+    "locales": {
+      "de": "الألمانية",
+      "en": "الإنجليزية",
+      "system": "النظام"
+    },
+    "multiple": "متعدد",
+    "name": "الاسم",
+    "navigationGuard": {
+      "message": "لديك تغييرات غير محفوظة. هل أنت متأكد من رغبتك في مغادرة هذه الصفحة؟ سيتم فقد تغييراتك.",
+      "title": "تغييرات غير محفوظة"
+    },
+    "none": "لا شيء",
+    "notifications": {
+      "copiedToClipboard": "تم نسخ {value} إلى الحافظة",
+      "copyFailed": "فشل النسخ إلى الحافظة",
+      "deleted": "تم الحذف",
+      "error": "خطأ",
+      "unexpectedError": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+      "updated": "تم التحديث"
+    },
+    "options": "الخيارات",
+    "postalCode": "الرمز البريدي",
+    "role": "الدور",
+    "seedData": {
+      "column": {
+        "articleNumber": "رقم المنتج",
+        "billableHours": "الساعات القابلة للفوترة",
+        "salesPipeline": "مسار المبيعات",
+        "stock": "المخزون"
+      },
+      "contact": {
+        "alex": {
+          "email": "alex.murphy@northlight.example",
+          "first": "أليكس",
+          "last": "ميرفي"
+        },
+        "elena": {
+          "email": "elena.costa@harborline.example",
+          "first": "إلينا",
+          "last": "كوستا"
+        },
+        "linnea": {
+          "email": "linnea.holm@kestrelstudios.example",
+          "first": "لينيا",
+          "last": "هولم"
+        },
+        "marius": {
+          "email": "marius.becker@marlowecole.example",
+          "first": "ماريوس",
+          "last": "بيكر"
+        },
+        "priya": {
+          "email": "priya.iyer@northlight.example",
+          "first": "بريا",
+          "last": "أير"
+        },
+        "rashid": {
+          "email": "rashid.khan@atlasmobility.example",
+          "first": "رشيد",
+          "last": "خان"
+        },
+        "sara": {
+          "email": "sara.romero@atlasmobility.example",
+          "first": "سارة",
+          "last": "روميرو"
+        },
+        "tomas": {
+          "email": "tomas.lindberg@harborline.example",
+          "first": "توماس",
+          "last": "ليندبيرغ"
+        }
+      },
+      "deal": {
+        "atlasDiscovery": "سباق استكشاف أطلس",
+        "atlasExpansion": "توسعة أسطول أطلس",
+        "atlasPilot": "طرح تجريبي لأطلس",
+        "atlasRetainer": "عقد أطلس المستمر",
+        "harborDiscovery": "ورشة عمل تحديد نطاق هاربر",
+        "harborRollout": "حزمة طرح هاربر",
+        "kestrelFlagship": "إطلاق كيستريل الرئيسي",
+        "kestrelRetainer": "تطبيق كيستريل + عقد مستمر",
+        "marloweBulk": "طلب مارلو بالجملة",
+        "marloweImplementation": "تطبيق مارلو الكامل",
+        "northLightDiscovery": "استكشاف نورث لايت",
+        "northLightStarter": "طلب نورث لايت الابتدائي"
+      },
+      "organization": {
+        "atlasMobility": "أطلس موبيليتي",
+        "harborAndLine": "هاربر آند لاين",
+        "kestrelStudios": "كيستريل ستوديوز",
+        "marloweAndCole": "مارلو آند كول",
+        "northLight": "نورث لايت جروب"
+      },
+      "pipeline": {
+        "lost": "خاسر",
+        "new": "جديد",
+        "qualified": "مؤهل",
+        "quoted": "تم عرض السعر",
+        "won": "رابح"
+      },
+      "service": {
+        "discovery": "استكشاف",
+        "enterpriseKit": "حزمة المؤسسات",
+        "implementation": "تطبيق",
+        "premiumKit": "حزمة بريميوم",
+        "retainer": "عقد مستمر",
+        "starterKit": "حزمة ابتدائية"
+      },
+      "task": {
+        "checkStock": "التحقق من مستويات المخزون",
+        "confirmBulkOrder": "تأكيد تفاصيل الطلب بالجملة",
+        "contractReview": "مراجعة عقد التوسعة",
+        "discoveryWorkshop": "إجراء ورشة عمل استكشافية",
+        "followUp": "متابعة بعد التوقف",
+        "gatherRequirements": "جمع المتطلبات",
+        "implementationPlan": "مسودة خطة التطبيق",
+        "introCall": "مكالمة تعريفية",
+        "kickoffPrep": "تجهيز مواد بدء المشروع",
+        "postMortem": "كتابة تقييم ما بعد المشروع",
+        "retainerCheckIn": "جدولة اجتماع متابعة العقد المستمر",
+        "sendQuote": "إرسال عرض السعر",
+        "shipStarterKits": "شحن الحزم الابتدائية"
+      },
+      "widget": {
+        "activeDealsByStage": "الصفقات النشطة",
+        "dealsByStage": "الصفقات حسب المرحلة",
+        "dealValueByOrg": "قيمة الصفقة حسب المؤسسة",
+        "tasksByStatus": "المهام حسب الحالة",
+        "topDealsByValue": "أهم الصفقات حسب القيمة",
+        "totalContacts": "جهات الاتصال",
+        "valueByStage": "قيمة مسار المبيعات",
+        "valuePerService": "القيمة لكل خدمة"
+      }
+    },
+    "single": "مفرد",
+    "sort": {
+      "ascending": "تصاعدي",
+      "descending": "تنازلي",
+      "direction": "الاتجاه",
+      "field": "ترتيب حسب"
+    },
+    "state": "الولاية/المحافظة",
+    "status": "الحالة",
+    "street": "الشارع",
+    "systemTasks": {
+      "userPendingAuthorization": {
+        "alert": "هذه مهمة نظامية لا يمكن حذفها يدوياً. يرجى الموافقة على المستخدم في <link>إعدادات الشركة</link> لحل هذه المهمة.",
+        "description": "قام مستخدم بقبول دعوتك. يرجى الموافقة على المستخدم لقبول الدعوة.",
+        "title": "الموافقة على المستخدم"
+      }
+    },
+    "table": {
+      "ariaLabel": "جدول البيانات",
+      "columns": {
+        "age": "العمر",
+        "amount": "المبلغ",
+        "assignedUser": "معين إلى",
+        "contacts": "جهات الاتصال",
+        "created": "تم الإنشاء في",
+        "createdAt": "تم الإنشاء في",
+        "deals": "الصفقات",
+        "description": "الوصف",
+        "email": "البريد الإلكتروني",
+        "emails": "البريد الإلكتروني",
+        "enabled": "مفعل",
+        "endDate": "تاريخ الانتهاء",
+        "entity": "العنصر",
+        "entityId": "معرف العنصر",
+        "event": "الحدث",
+        "events": "الأحداث",
+        "expiresAt": "تنتهي في",
+        "firstName": "الاسم الأول",
+        "id": "المعرف",
+        "lastName": "اسم العائلة",
+        "lastRequest": "آخر استخدام",
+        "name": "الاسم",
+        "notes": "ملاحظات",
+        "organization": "المؤسسة",
+        "organizations": "المؤسسات",
+        "phones": "الهاتف",
+        "role": "الدور",
+        "selectLabel": "أعمدة الجدول",
+        "services": "الخدمات",
+        "startDate": "تاريخ البدء",
+        "status": "الحالة",
+        "statusCode": "رمز الحالة",
+        "tasks": "المهام",
+        "team": "الفريق",
+        "title": "العنوان",
+        "total": "المجموع",
+        "totalQuantity": "كمية الخدمة",
+        "totalValue": "قيمة الصفقة",
+        "type": "النوع",
+        "updatedAt": "تم التحديث في",
+        "url": "الرابط",
+        "user": "المستخدم",
+        "users": "معين إلى"
+      },
+      "emptyContent": "لم يتم العثور على إدخالات",
+      "groupBy": "تجميع حسب",
+      "layout": "تخطيط",
+      "pageSize": "حجم الصفحة",
+      "paginationRange": "{from} - {to} من {total}",
+      "search": "بحث...",
+      "ungrouped": "غير مجمع"
+    },
+    "theme": "السمة",
+    "themes": {
+      "dark": "مظلم",
+      "light": "فاتح",
+      "system": "النظام"
+    },
+    "type": "النوع",
+    "types": {
+      "array": "مصفوفة",
+      "bigint": "عدد صحيح كبير",
+      "boolean": "منطقي",
+      "date": "تاريخ",
+      "float": "رقم عشري",
+      "function": "دالة",
+      "integer": "عدد صحيح",
+      "map": "خريطة",
+      "nan": "ليس رقماً",
+      "never": "أبداً",
+      "null": "فارغ",
+      "number": "رقم",
+      "object": "كائن",
+      "promise": "وعد",
+      "set": "مجموعة",
+      "string": "نص",
+      "symbol": "رمز",
+      "undefined": "غير معرّف",
+      "unknown": "غير معروف",
+      "void": "فراغ"
+    },
+    "username": "اسم المستخدم",
+    "userRoles": {
+      "admin": "مدير",
+      "member": "عضو"
+    },
+    "userStatuses": {
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "pendingAuthorization": "في انتظار الموافقة"
+    },
+    "validations": {
+      "cuid": "معرف Cuid",
+      "datetime": "التاريخ والوقت",
+      "email": "البريد الإلكتروني",
+      "regex": "تعبير نمطي",
+      "url": "رابط",
+      "uuid": "معرف UUID"
+    }
+  },
+  "CompanyDetailsForm": {
+    "subtitle": "اسم مساحة العمل الخاصة بك وعنوانها وعملتها الافتراضية.",
+    "title": "الملف الشخصي للشركة"
+  },
+  "CompanyInvite": {
+    "cta": "قبول الدعوة",
+    "fallback": "إذا لم يعمل الزر، يمكنك نسخ هذا الرابط ولصقه في متصفحك: ",
+    "intro": "دعاك {inviterName} للانضمام إلى فريقه على Customermates. انقر على الزر أدناه لقبول الدعوة وإنشاء حسابك.",
+    "preview": "دعاك {inviterName} إلى {companyName} على Customermates",
+    "subject": "انضم إلى {companyName} على Customermates"
+  },
+  "CompanyInviteModal": {
+    "copyLink": "نسخ الرابط",
+    "description": "شارك هذا الرابط مع المستخدمين الذين ترغب في دعوتهم إلى شركتك.",
+    "expiresAt": "تنتهي صلاحيته في {date}.",
+    "generating": "جاري إنشاء الرابط...",
+    "label": "رابط الدعوة",
+    "title": "دعوة مستخدم"
+  },
+  "CompanyUserModal": {
+    "activeUserWarning": "يمكنك تحرير حساب المستخدم الخاص بك في <settingsLink>إعداداتك</settingsLink>.",
+    "title": "المستخدم"
+  },
+  "ContactModal": {
+    "emailsLabel": "البريد الإلكتروني",
+    "phonesLabel": "الهاتف",
+    "title": "جهة الاتصال"
+  },
+  "ContactPage": {
+    "description": "هل لديك سؤال، أو تريد عرضاً توضيحياً، أو تستكشف شراكة؟ أرسل لي ملاحظة وسأعود إليك خلال يوم.",
+    "form": {
+      "messagePlaceholder": "على ماذا تعمل، وكيف يمكنني المساعدة؟",
+      "submit": "إرسال الرسالة",
+      "successBody": "سأعود إليك على البريد الإلكتروني الذي قدمته، عادةً خلال 24 ساعة.",
+      "successCta": "إرسال آخر",
+      "successTitle": "شكراً — تم استلام الرسالة.",
+      "successToast": "شكراً — تم استلام الرسالة. سأعود إليك قريباً."
+    },
+    "highlights": {
+      "direct": {
+        "body": "هل تفضل البريد الإلكتروني؟ اكتب مباشرة. استفسارك يصل إلى نفس المكان.",
+        "title": "البريد: mail@customermates.com"
+      },
+      "fast": {
+        "body": "عادةً خلال 24 ساعة، وغالباً في نفس اليوم.",
+        "title": "رد سريع"
+      },
+      "personal": {
+        "body": "لا يوجد قائمة انتظار للتذاكر. أنا المؤسس وأرد شخصياً.",
+        "title": "مباشرة معي"
+      }
+    },
+    "meta": {
+      "description": "تواصل مع Customermates. أسئلة، شراكات، أو مجرد إلقاء التحية — أقرأ كل رسالة.",
+      "title": "اتصل بـ Customermates"
+    },
+    "title": "لنتحدث."
+  },
+  "ContactsCard": {
+    "title": "جهات الاتصال"
+  },
+  "ContactsPage": {
+    "contactsTab": "جهات الاتصال",
+    "organizationsTab": "المؤسسات"
+  },
+  "CTAButtons": {
+    "startFree": "ابدأ مجاناً",
+    "viewLiveDemo": "عرض عرض توضيحي مباشر"
+  },
+  "Dashboard": {
+    "addCard": "إضافة مخطط",
+    "aggregationType": "نوع التجميع",
+    "aggregationTypes": {
+      "count": "عدد {entities}",
+      "dealQuantity": "عدد الخدمات في الصفقات",
+      "dealValue": "قيمة الصفقة المتعلقة بـ {entity}",
+      "field": "الحقل"
+    },
+    "barColors": "ألوان الأعمدة",
+    "displayType": "نوع العرض",
+    "displayTypes": {
+      "doughnutChart": "مخطط دائري مجوف",
+      "horizontalBarChart": "مخطط أعمدة أفقي",
+      "horizontalBarChartWithLabels": "مخطط أعمدة أفقي مع تسميات",
+      "radarChart": "مخطط راداري",
+      "verticalBarChart": "مخطط أعمدة رأسي",
+      "verticalBarChartWithLabels": "مخطط أعمدة رأسي مع تسميات"
+    },
+    "endDate": "تاريخ الانتهاء",
+    "entityType": "العنصر",
+    "entityTypes": {
+      "contact": "جهة اتصال",
+      "deal": "صفقة",
+      "organization": "مؤسسة",
+      "service": "خدمة",
+      "task": "مهمة"
+    },
+    "greeting": "يوم سعيد",
+    "greetingName": "يوم سعيد، {name}",
+    "groupBy": "تجميع حسب",
+    "groupBys": {
+      "contact": "جهة اتصال",
+      "deal": "صفقة",
+      "none": "بدون تجميع",
+      "organization": "مؤسسة",
+      "service": "خدمة"
+    },
+    "horizontal": "عرض أفقي",
+    "isTemplate": "مشاركة كقالب للمستخدمين الآخرين في مؤسستك",
+    "lastUpdated": "تم التحديث {time}",
+    "limit": "الحد الأقصى لعدد الإدخالات",
+    "refresh": "تحديث",
+    "reverseXAxis": "عكس المحور السيني",
+    "reverseYAxis": "عكس المحور الصادي",
+    "selectWidgetTemplate": "قالب المخطط",
+    "selectWidgetTemplateDescription": "يمكنك تحديد المخططات الموجودة من أعضاء مؤسستك واستخدامها كقالب للمخطط الجديد الخاص بك.",
+    "startDate": "تاريخ البدء",
+    "tabs": {
+      "config": "الإعدادات",
+      "dealFilters": "عوامل تصفية الصفقات",
+      "display": "العرض",
+      "filters": "عوامل تصفية {entityType}"
+    },
+    "ungrouped": "غير مجمع",
+    "widget": "المخطط",
+    "widgetTitle": "العنوان",
+    "widgetType": "النوع",
+    "widgetTypes": {
+      "quantity": {
+        "description": "يعرض إجمالي كمية الخدمات المخصصة للصفقات لكل فترة. يتم تجميع الكميات حسب اختيار 'تجميع حسب' لمقارنة القطاعات.",
+        "short": "كمية الخدمة مع مرور الوقت"
+      },
+      "value": {
+        "description": "يعرض إجمالي القيمة النقدية للخدمات المتعلقة بالصفقات لكل فترة. يتم تجميع القيم حسب اختيار 'تجميع حسب' (مثل المؤسسة، جهة الاتصال، الخدمة، أو العمود المخصص).",
+        "short": "قيمة الصفقة مع مرور الوقت"
+      }
+    }
+  },
+  "DataManagementFeatures": {
+    "features": {
+      "auditLog": {
+        "description": "سجل تتبع التغييرات.",
+        "title": "سجل التدقيق"
+      },
+      "export": {
+        "description": "تصدير بيانات CRM للنسخ الاحتياطي أو الاستخدام الخارجي.",
+        "title": "تصدير"
+      },
+      "import": {
+        "description": "استيراد CSV لجهات الاتصال والمؤسسات والصفقات.",
+        "title": "استيراد"
+      }
+    },
+    "subtitle": "استيراد البيانات وتصديرها وشفافيتها",
+    "title": "إدارة البيانات"
+  },
+  "DealModal": {
+    "clearDates": "مسح التواريخ",
+    "contactsLabel": "جهة الاتصال",
+    "currencyLabel": "العملة",
+    "dateRangeLabel": "الفترة",
+    "endDateLabel": "تاريخ الانتهاء",
+    "noServicesAdded": "لم تتم إضافة أي خدمات بعد",
+    "organizationsLabel": "المؤسسات",
+    "quantity": "الكمية",
+    "quantityLabel": "الكمية",
+    "sameYearValidation": "يجب أن يكون تاريخا البدء والانتهاء ضمن نفس العام",
+    "serviceLabel": "الخدمة",
+    "servicesLabel": "الخدمات",
+    "startDateLabel": "تاريخ البدء",
+    "statusLabel": "الحالة",
+    "title": "الصفقة",
+    "totalLabel": "المجموع",
+    "totalQuantityLabel": "إجمالي الكمية",
+    "totalValueLabel": "القيمة الإجمالية",
+    "valueLabel": "القيمة"
+  },
+  "DealsCard": {
+    "title": "الصفقات"
+  },
+  "Diagrams": {
+    "groups": "مجموعات",
+    "noData": "لا توجد بيانات متاحة",
+    "noGroup": "غير معين",
+    "quantity": "الكمية",
+    "sortBy": {
+      "count": "العدد",
+      "value": "القيمة"
+    },
+    "total": "الإجمالي",
+    "value": "القيمة"
+  },
+  "DocsPage": {
+    "copyMarkdown": "نسخ Markdown",
+    "englishOnlyAlert": "وثائق نقطة نهاية API التقنية متاحة باللغة الإنجليزية فقط. وذلك لأن وثائق API تتطلب مصطلحات تقنية دقيقة واتساقاً مع المعايير الصناعية.",
+    "liveDataAlert": "سيؤثر تنفيذ العمليات في بيئة اختبار API على بياناتك المباشرة.",
+    "markdownCopied": "تم نسخ Markdown إلى الحافظة.",
+    "markdownCopyFailed": "فشل نسخ Markdown.",
+    "open": "فتح",
+    "openInChatGPT": "فتح في ChatGPT",
+    "openInClaude": "فتح في Claude",
+    "openMarkdown": "فتح Markdown"
+  },
+  "DocsSidebar": {
+    "apiKeys": "مفاتيح API",
+    "architectureSecurity": "الهندسة والأمان",
+    "auditLogging": "تسجيل التدقيق",
+    "comparison": "المقارنة",
+    "concepts": "المفاهيم الأساسية",
+    "connectChatgpt": "الاتصال بـ ChatGPT",
+    "connectClaudeCode": "الاتصال بـ Claude Code",
+    "connectClaudeDesktop": "الاتصال بـ Claude Desktop",
+    "connectCodex": "الاتصال بـ Codex",
+    "connectCursor": "الاتصال بـ Cursor",
+    "connectGemini": "الاتصال بـ Gemini",
+    "connectYourAi": "الاتصال بالذكاء الاصطناعي الخاص بك",
+    "customColumns": "الأعمدة المخصصة",
+    "entitiesRelationships": "الكيانات والعلاقات",
+    "features": "الميزات",
+    "filterSyntax": "بناء جملة التصفية",
+    "fromPipedrive": "من Pipedrive",
+    "getStarted": "ابدأ",
+    "gettingStarted": "بدء الاستخدام",
+    "goBack": "رجوع",
+    "integrations": "التكاملات",
+    "introduction": "مقدمة",
+    "invitingUsers": "دعوة المستخدمين",
+    "managingYourInstallation": "إدارة التثبيت الخاص بك",
+    "mcp": "MCP",
+    "mcpToolCatalog": "كتالوج أدوات MCP",
+    "n8n": "N8N",
+    "openapi": "OpenAPI 3.1.0",
+    "organizationSettings": "إعدادات المؤسسة",
+    "permissionsRoles": "الأذونات والأدوار",
+    "quickstart": "بدء سريع",
+    "reference": "مرجع",
+    "reportAndStatistics": "التقارير والإحصائيات",
+    "selfHosting": "الاستضافة الذاتية",
+    "selfHostVsCloud": "الاستضافة الذاتية مقابل السحابية",
+    "setupAiAssistant": "إعداد مساعد الذكاء الاصطناعي",
+    "tableAndKanbanView": "عرض الجدول وكانبان",
+    "webhookEvents": "أحداث Webhook",
+    "webhooks": "Webhooks",
+    "webhooksEvents": "Webhooks والأحداث"
+  },
+  "Editor": {
+    "blockQuote": "اقتباس",
+    "bold": "عريض",
+    "bulletList": "قائمة نقطية",
+    "divider": "فاصل",
+    "heading1": "عنوان 1",
+    "heading2": "عنوان 2",
+    "italic": "مائل",
+    "link": "رابط",
+    "noResults": "لا توجد نتائج",
+    "normalText": "نص عادي",
+    "numberedList": "قائمة مرقمة",
+    "placeholder": "اكتب '/' للأوامر...",
+    "removeLink": "إزالة الرابط",
+    "strikethrough": "يتوسطه خط",
+    "taskList": "قائمة مهام",
+    "underline": "تسطير",
+    "urlPlaceholder": "أدخل الرابط...",
+    "urlPrompt": "الرابط"
+  },
+  "EmailVerification": {
+    "notVerified": "البريد الإلكتروني غير موثق",
+    "resend": "إعادة إرسال البريد الإلكتروني للتوثيق",
+    "resending": "جاري الإرسال...",
+    "resendSuccess": "تم إرسال بريد التوثيق.",
+    "verified": "تم توثيق البريد الإلكتروني"
+  },
+  "ErrorCard": {
+    "contactSupport": "لا تقلق، لقد تم إعلامنا تلقائياً بهذه المشكلة ونحن نبحث فيها بالفعل. إذا كنت بحاجة إلى مساعدة فورية، فلا تتردد في التواصل مع فريق الدعم لدينا.",
+    "ctaLabel": "العودة إلى الصفحة الرئيسية",
+    "demoModeError": "الحذف والتغيير غير متاحين في الوضع التجريبي. <link>ابدأ مجاناً الآن</link> للوصول إلى جميع الميزات.",
+    "inactiveUser": "حسابك غير نشط حالياً. يرجى الاتصال بالمسؤول لتنشيط حسابك.",
+    "invalidInviteLink": "رابط الدعوة الذي استخدمته غير صالح أو ربما تم تعديله. يرجى التواصل مع المسؤول لطلب رابط دعوة جديد وصالح حتى تتمكن من متابعة التسجيل.",
+    "inviteLinkExpired": "رابط الدعوة الذي حاولت استخدامه انتهت صلاحيته ولم يعد صالحاً للاستخدام. يرجى الاتصال بالمسؤول وطلب رابط دعوة جديد لإكمال إعداد حسابك.",
+    "retry": "حاول مرة أخرى",
+    "subtitle": "عذراً! حدث خطأ ما",
+    "title": "حسناً، هذا محرج",
+    "unexpectedError": "حدث خطأ غير متوقع. لا تقلق، لقد تم إعلامنا ونحن نتعامل معه!"
+  },
+  "ErrorTestPage": {
+    "clientSideErrors": {
+      "description": "يجب أن يؤدي إلى تشغيل UnexpectedErrorToaster",
+      "title": "أخطاء جانب العميل",
+      "triggerAsyncClientError": "تشغيل خطأ عميل غير متزامن",
+      "triggerClientError": "تشغيل خطأ عميل"
+    },
+    "serverSideError": {
+      "description": "يجب أن يعيد التوجيه إلى صفحة الخطأ",
+      "title": "خطأ جانب الخادم",
+      "triggerServerError": "تشغيل خطأ خادم"
+    },
+    "subtitle": "نكسر الأشياء عن قصد، من أجل العلم!",
+    "title": "اختبار الأخطاء"
+  },
+  "FAQSection": {
+    "contactCta": "اتصل بنا ←",
+    "contactIntro": "ألم تجد ما تبحث عنه؟",
+    "label": "الأسئلة الشائعة"
+  },
+  "FeaturesCTA": {
+    "description": "ابدأ مع Customermates اليوم وأدر علاقاتك مع العملاء بكفاءة",
+    "noCreditCard": "لا حاجة لبطاقة ائتمان • يمكنك الإلغاء في أي وقت • أول 7 أيام مجانية",
+    "title": "هل أنت مستعد للبدء؟"
+  },
+  "FeaturesHero": {
+    "description": "نظرة عامة على جميع ميزات Customermates: جهات الاتصال والصفقات والخدمات والمهام وميزات الفريق وأتمتة n8n. متوافق مع GDPR، سريع البدء، ومثالي للشركات الصغيرة.",
+    "title": "جميع الميزات التي يحتاجها نظام CRM للشركات الصغيرة"
+  },
+  "FeaturesPage": {
+    "metadataDescription": "جميع الميزات التي يحتاجها نظام CRM للشركات الصغيرة",
+    "metadataTitle": "Customermates | الميزات"
+  },
+  "feedback": {
+    "general": {
+      "description": "ملاحظاتك تساعدنا على التحسن. شارك أفكارك، أو أبلغ عن مشكلة، أو أخبرنا بما يعمل بشكل جيد حتى نتمكن من بناء منتج أفضل لك",
+      "title": "شارك ملاحظاتك"
+    },
+    "success": "تم استلام الملاحظات. أنت الآن جزء رسمي من فريق البناء."
+  },
+  "Footer": {
+    "blogViewAll": "عرض جميع المقالات",
+    "compare": "مقارنة",
+    "compareViewAll": "عرض جميع المقارنات",
+    "copyright": "@ Customermates",
+    "copyrightText": "© {year} Customermates. جميع الحقوق محفوظة.",
+    "features": "الميزات",
+    "featuresViewAll": "عرض جميع الميزات",
+    "helpAndFeedback": "مساعدة",
+    "imprint": "بيانات النشر",
+    "legal": "قانوني",
+    "privacy": "الخصوصية",
+    "product": "المنتج",
+    "resources": "الموارد",
+    "solutions": "الحلول",
+    "solutionsViewAll": "عرض جميع القطاعات",
+    "terms": "الشروط"
+  },
+  "ForgotPasswordForm": {
+    "backToSignIn": "هل تذكر كلمة المرور؟ <backToSignInLink>تسجيل الدخول</backToSignInLink>",
+    "confirmEmailLabel": "تأكيد البريد الإلكتروني",
+    "emailLabel": "البريد الإلكتروني",
+    "resetLinkInvalid": "رابط إعادة التعيين قد انتهت صلاحيته. يرجى طلب رابط جديد.",
+    "resetLinkSent": "تم إرسال رابط إعادة التعيين إلى بريدك الإلكتروني.",
+    "sendCta": "إرسال رابط إعادة التعيين",
+    "subtitle": "سنرسل لك رابط إعادة التعيين.",
+    "title": "نسيت كلمة المرور"
+  },
+  "GlobalSearch": {
+    "clearRecent": "مسح",
+    "emptyPrompt": "ابدأ الكتابة للبحث في جهات الاتصال والمؤسسات والصفقات والخدمات الخاصة بك.",
+    "groupContact": "جهات الاتصال",
+    "groupDeal": "الصفقات",
+    "groupOrganization": "المؤسسات",
+    "groupRecent": "التي تم فتحها مؤخراً",
+    "groupService": "الخدمات",
+    "hintNavigate": "تنقل",
+    "hintOpen": "فتح",
+    "loading": "جاري البحث...",
+    "noResults": "لم يتم العثور على نتائج",
+    "placeholder": "بحث...",
+    "staleItem": "هذا العنصر لم يعد موجوداً وتمت إزالته من العناصر الحديثة الخاصة بك."
+  },
+  "HomepageHowItWorks": {
+    "loopCaption": "▶ صامت · حلقات · 10 ثوانٍ",
+    "tailCaption": "مقتطف واحد · الذكاء الاصطناعي الخاص بك"
+  },
+  "HomepagePricing": {
+    "cloud": {
+      "badge": "الأكثر طلباً",
+      "ctaText": "ابدأ مجاناً",
+      "featureAudit": "سجلات التدقيق",
+      "featureEverything": "كل ما في الإصدار ذاتي الاستضافة",
+      "featureMcp": "نقطة نهاية MCP مستضافة",
+      "featurePriority": "دعم ذو أولوية",
+      "featureSso": "SSO",
+      "period": "/ مستخدم / شهر",
+      "price": "€7",
+      "tag": "مستضافة في فرانكفورت. ابدأ مجاناً، بدون بطاقة ائتمان.",
+      "title": "سحابي"
+    },
+    "compare": {
+      "cancelAnytime": "ألغِ في أي وقت",
+      "gdpr": "متوافق مع GDPR",
+      "noLimits": "لا توجد حدود للميزات",
+      "openSource": "مفتوح المصدر"
+    },
+    "eyebrow": "التسعير",
+    "selfHosted": {
+      "ctaText": "تحميل",
+      "featureApi": "جميع واجهات API و MCP و webhooks",
+      "featureCommunity": "دعم المجتمع",
+      "featureN8n": "تكاملات n8n",
+      "featureRecords": "سجلات غير محدودة",
+      "featureUsers": "مستخدمون غير محدودين",
+      "period": "للأبد",
+      "price": "مجاني",
+      "tag": "شغله على الخادم الخاص بك باستخدام Docker Compose. كود كامل. رخصة AGPLv3.",
+      "title": "استضافة ذاتية"
+    },
+    "subtitle": "لا توجد تكاليف خفية، ولا حدود للميزات. استضف بنفسك مجاناً إلى الأبد، أو ابدأ على السحابة بدون بطاقة ائتمان.",
+    "title": "بسيط، صادق، أوروبي"
+  },
+  "HomepageStatsRow": {
+    "taglineMcp": "MCP",
+    "taglinePost": "، لذلك يعمل مع أي نموذج تدفع مقابله بالفعل",
+    "taglinePre": "استخدم الذكاء الاصطناعي الخاص بك. Customermates يتحدث"
+  },
+  "Loading": {
+    "text": "جاري التحميل..."
+  },
+  "MassActions": {
+    "customFields": "الحقول المخصصة",
+    "delete": "حذف المحدد",
+    "noMatchingFields": "لا توجد حقول تطابق بحثك.",
+    "searchFieldPlaceholder": "ابحث في الحقول...",
+    "selectedCount": "{count, plural, zero {# عنصر محدد} one {# عنصر محدد} two {# عنصرين محددين} few {# عناصر محددة} many {# عنصراً محدداً} other {# عنصر محدد}}",
+    "selectField": "اختر حقلاً",
+    "selectValue": "اختر قيمة",
+    "update": "تحديث",
+    "updateValue": "تطبيق القيمة"
+  },
+  "NavigationBar": {
+    "addContact": "إضافة جهة اتصال",
+    "addDeal": "إضافة صفقة",
+    "addOrganization": "إضافة مؤسسة",
+    "addPickerDescription": "اختر نوع السجل الذي تريد إنشاءه.",
+    "addPickerTitle": "إنشاء جديد...",
+    "addService": "إضافة خدمة",
+    "addTask": "إضافة مهمة",
+    "affiliate": "برنامج الشراكة",
+    "apiDocs": "توثيق API",
+    "automation": "أتمتة",
+    "blog": "المدونة",
+    "contacts": "جهات الاتصال",
+    "crm": "CRM",
+    "dashboard": "لوحة المعلومات",
+    "deals": "الصفقات",
+    "details": "التفاصيل",
+    "docs": "التوثيق",
+    "faq": "الأسئلة الشائعة",
+    "features": "الميزات",
+    "general": "عام",
+    "members": "الأعضاء",
+    "mission": "المهمة",
+    "organizations": "المؤسسات",
+    "overview": "نظرة عامة",
+    "pricing": "التسعير",
+    "search": "بحث",
+    "services": "الخدمات",
+    "settings": "الإعدادات",
+    "tasks": "المهام",
+    "webhooks": "Webhooks",
+    "workspace": "مساحة العمل"
+  },
+  "NotFoundPage": {
+    "body": "لقد تم إعلامنا تلقائياً بأن هذه الصفحة ذهبت في إجازة. سوف نتتبعها ونعيدها قريباً!",
+    "ctaLabel": "العودة إلى الصفحة الرئيسية",
+    "subtitle": "ذهبت هذه الصفحة في إجازة دون إخبارنا",
+    "title": "عذراً! لقد دخلت إلى الفراغ"
+  },
+  "OnboardingForm": {
+    "agreeToTerms": "أوافق على <dataPrivacyLink>سياسة الخصوصية</dataPrivacyLink> وعلى <termsOfServiceLink>الشروط والأحكام</termsOfServiceLink>"
+  },
+  "OnboardingWizard": {
+    "ai": {
+      "choices": {
+        "claudeCode": "Claude Code",
+        "claudeDesktop": "Claude Desktop",
+        "codex": "Codex",
+        "cursor": "Cursor",
+        "gemini": "Gemini",
+        "skip": "تخطي الآن"
+      },
+      "createKey": "إنشاء مفتاح API",
+      "createKeyIntro": "قم بإنشاء مفتاح API لهذا الوكيل. يتم عرض المفتاح مرة واحدة ويتم تضمينه في مقتطف التثبيت أدناه.",
+      "errors": {
+        "createFailed": "تعذر إنشاء مفتاح API. يرجى المحاولة مرة أخرى."
+      },
+      "fullGuide": "دليل الإعداد الكامل ←",
+      "install": {
+        "instruction": {
+          "claudeCode": "قم بتشغيل هذا في أي محطة طرفية:",
+          "claudeDesktop": "افتح Claude ← الإعدادات ← المطور ← تحرير التكوين، قم بدمج هذا، ثم اخرج وأعد فتح Claude Desktop:",
+          "codex": "أضف هذا إلى ~/.codex/config.toml:",
+          "cursor": "في Cursor، افتح الإعدادات ← Tools & MCP ← إضافة خادم MCP جديد، ثم الصق:",
+          "gemini": "أضف هذا إلى ~/.gemini/settings.json (ادمج ضمن mcpServers إذا كان موجوداً بالفعل):"
+        },
+        "label": "ربط Customermates بـ {tool}"
+      },
+      "promptHint": "الصق هذا كأول رسالة لك في أداة الذكاء الاصطناعي الخاصة بك. تخبر الوكيل بكيفية العمل مع CRM الخاص بك بأمان.",
+      "promptLabel": "أرسل هذه كرسالة افتتاحية",
+      "skipHint": "يمكنك إعداد هذا لاحقاً من ملفك الشخصي."
+    },
+    "avatarDescription": "اختياري. الصق رابطاً لصورة لنفسك — يجب أن تكون متاحة للعامة (بحيث يمكن لأي شخص لديه الرابط رؤيتها). اتركه فارغاً وسنعرض الأحرف الأولى من اسمك بدلاً من ذلك.",
+    "back": "رجوع",
+    "companyNameDescription": "يظهر هذا لأي شخص تدعوه إلى مساحة العمل الخاصة بك.",
+    "continue": "متابعة",
+    "demoData": {
+      "cleanDescription": "تخطي البيانات النموذجية. ستبدأ بمساحة عمل فارغة.",
+      "cleanLabel": "بدء نظيف",
+      "description": "هل تريد إعداد مساحة العمل الخاصة بك ببيانات نموذجية، أم البدء من الصفر تماماً؟",
+      "keepDescription": "ابدأ بجهات اتصال وصفقات وخدمات ومهام نموذجية حتى تتمكن من استكشاف التطبيق على الفور.",
+      "keepLabel": "الاحتفاظ بالبيانات النموذجية",
+      "recommended": "موصى به",
+      "title": "البيانات النموذجية"
+    },
+    "entities": {
+      "description": "اختر ما يناسبك بشكل أفضل. سنقوم بتخصيص مسار المبيعات والخدمات وأدوات لوحة المعلومات لتتناسب. يمكنك تغيير أنواع الأعمدة وإعادة تسمية أي شيء لاحقاً، هذا يحدد فقط الشكل الابتدائي.",
+      "product": {
+        "description": "أنت تبيع أشياء مادية أو رقمية بالوحدات. سنضيف حقولاً لأرقام المنتجات والمخزون.",
+        "example": "حزمة ابتدائية مع SKUs والكميات وأعداد المخزون.",
+        "title": "منتجات"
+      },
+      "service": {
+        "description": "أنت تبيع الوقت أو الخبرة أو العقود المتكررة. سنضيف حقلاً للساعات القابلة للفوترة.",
+        "example": "سباق استكشافي، مشروع تطبيق، عقد شهري متكرر.",
+        "title": "خدمات"
+      }
+    },
+    "finish": "إنهاء",
+    "invite": {
+      "emailCount": "{current} من {max} بريد إلكتروني · افصل بفاصلة أو اضغط Enter",
+      "emailPlaceholder": "colleague@example.com",
+      "linkDescription": "أي شخص لديه هذا الرابط يمكنه الانضمام إلى فريقك.",
+      "linkFailed": "تعذر إنشاء رابط الدعوة.",
+      "linkValidity": "الرابط صالح لمدة 7 أيام.",
+      "loadingLink": "جاري إنشاء الرابط...",
+      "send": "إرسال الدعوات",
+      "sentSuccess": "تم إرسال {count} دعوة.",
+      "tabs": {
+        "email": "إرسال رسائل بريد إلكتروني",
+        "link": "مشاركة الرابط"
+      }
+    },
+    "next": "التالي",
+    "progress": "الخطوة {current} من {total}",
+    "steps": {
+      "ai": {
+        "placeholder": "مكان لتكامل الذكاء الاصطناعي",
+        "subtitle": "دع Claude Code أو Codex يدير CRM الخاص بك نيابة عنك.",
+        "title": "ربط وكيل ذكاء اصطناعي"
+      },
+      "company": {
+        "placeholder": "مكان لنموذج الشركة",
+        "subtitle": "بعض التفاصيل حتى تبدو الدعوات ورسائل البريد الإلكتروني صحيحة.",
+        "title": "شركتك"
+      },
+      "demoData": {
+        "subtitle": "ابدأ بجهات اتصال وصفقات ومهام نموذجية، أو ابدأ بمساحة عمل فارغة.",
+        "title": "البيانات النموذجية"
+      },
+      "entities": {
+        "subtitle": "أخبرنا ماذا تبيع — وسنقوم بإعداد مساحة العمل الخاصة بك لتتناسب.",
+        "title": "ماذا تبيع؟"
+      },
+      "invite": {
+        "placeholder": "مكان لدعوة الفريق",
+        "subtitle": "شارك رابطاً أو أرسل دعوات عبر البريد الإلكتروني.",
+        "title": "دعوة فريقك"
+      },
+      "profile": {
+        "subtitle": "أخبرنا من أنت حتى نتمكن من إعداد مساحة العمل الخاصة بك.",
+        "title": "ملفك الشخصي"
+      }
+    }
+  },
+  "OrganizationCard": {
+    "title": "المؤسسات"
+  },
+  "OrganizationModal": {
+    "contactsLabel": "جهات الاتصال",
+    "title": "المؤسسة"
+  },
+  "PendingCard": {
+    "body": "يمكنك تسجيل الدخول بمجرد موافقة مسؤول الشركة على حسابك.",
+    "subtitle": "يتم حالياً مراجعة حسابك من قبل مسؤول الشركة",
+    "title": "في انتظار الموافقة"
+  },
+  "PendingPage": {
+    "body": "حسابك قيد الانتظار حالياً. يرجى الاتصال بالمسؤول للموافقة على حسابك.",
+    "title": "في انتظار الموافقة"
+  },
+  "PricingPage": {
+    "metadataDescription": "تسعير بسيط للشركات الصغيرة",
+    "metadataTitle": "Customermates | التسعير"
+  },
+  "ProfileSections": {
+    "apiKeysDescription": "مفاتيح API طويلة الأجل للوصول البرمجي.",
+    "detailsDescription": "اسمك، صورتك الشخصية، وحالة حسابك.",
+    "settingsDescription": "اللغة، السمة، التنسيق، تفضيلات البريد الإلكتروني."
+  },
+  "ResetPassword": {
+    "cta": "إعادة تعيين كلمة المرور",
+    "fallback": "إذا لم يعمل الزر أعلاه، يمكنك نسخ هذا الرابط ولصقه في متصفحك: ",
+    "intro": "انقر على الزر أدناه لاختيار كلمة مرور جديدة.",
+    "securityNotice": "إذا لم تطلب إعادة تعيين كلمة المرور، يمكنك تجاهل هذه الرسالة وحذفها بأمان.",
+    "subject": "إعادة تعيين كلمة المرور الخاصة بك"
+  },
+  "ResetPasswordForm": {
+    "backToSignIn": "هل تذكر كلمة المرور؟ <backToSignInLink>تسجيل الدخول</backToSignInLink>",
+    "confirmPasswordLabel": "تأكيد كلمة المرور",
+    "passwordLabel": "كلمة المرور",
+    "resetPasswordCta": "إعادة تعيين",
+    "subtitle": "أدخل كلمة المرور الجديدة الخاصة بك.",
+    "title": "إعادة تعيين كلمة المرور الخاصة بك"
+  },
+  "RoleModal": {
+    "descriptionLabel": "الوصف",
+    "manageAccess": "إدارة",
+    "nameLabel": "الاسم",
+    "no": "لا",
+    "readAccess": "حقوق القراءة",
+    "readAll": "الكل",
+    "readNone": "لا شيء",
+    "readOwn": "المُسند إليه",
+    "resourceHeader": "المورد",
+    "resources": {
+      "api": "API و Webhooks",
+      "auditLog": "سجل التدقيق",
+      "company": "الشركة",
+      "contacts": "جهات الاتصال",
+      "deals": "الصفقات",
+      "organizations": "المؤسسات",
+      "services": "الخدمات",
+      "tasks": "المهام",
+      "users": "المستخدمون والأدوار",
+      "widgets": "لوحة المعلومات والمخططات"
+    },
+    "systemAlert": "هذا دور نظامي ولا يمكن تحريره أو حذفه.",
+    "systemDescription": "الوصول الكامل إلى جميع الميزات والإعدادات. لا يمكن تعديله أو حذفه.",
+    "systemName": "مدير",
+    "title": "الدور",
+    "yes": "نعم"
+  },
+  "RolesCard": {
+    "custom": "مخصص",
+    "system": "نظامي",
+    "title": "الأدوار"
+  },
+  "ServiceModal": {
+    "amount": "المبلغ",
+    "assignedUser": "المستخدم المعين",
+    "currency": "العملة",
+    "deals": "الصفقات",
+    "name": "الاسم",
+    "quantity": "الكمية",
+    "title": "الخدمة",
+    "total": "الإجمالي"
+  },
+  "ServicesCard": {
+    "title": "الخدمات"
+  },
+  "SignInForm": {
+    "agreeToTerms": "بتسجيل الدخول، فإنك توافق على <termsOfServiceLink>الشروط</termsOfServiceLink> و<dataPrivacyLink>سياسة الخصوصية</dataPrivacyLink>.",
+    "buttonLabel": "المتابعة مع {provider}",
+    "emailLabel": "عنوان البريد الإلكتروني",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "or": "أو",
+    "passwordLabel": "كلمة المرور",
+    "rememberMe": "تذكرني",
+    "signInCta": "تسجيل الدخول",
+    "signInTitle": "تسجيل الدخول إلى حسابك",
+    "subtitle": "للمتابعة إلى Customermates",
+    "switchToSignUp": "ليس لديك حساب؟ <registerLink>التسجيل</registerLink>"
+  },
+  "SignUpForm": {
+    "acceptInviteCta": "قبول الدعوة",
+    "agreeToTerms": "بالتسجيل، فإنك توافق على <termsOfServiceLink>الشروط</termsOfServiceLink> و<dataPrivacyLink>سياسة الخصوصية</dataPrivacyLink>.",
+    "buttonLabel": "التسجيل باستخدام {provider}",
+    "emailConfirmLabel": "تأكيد البريد الإلكتروني",
+    "emailLabel": "البريد الإلكتروني",
+    "inviteSubtitle": "لقد تمت دعوتك للانضمام إلى <bold>{company}</bold>. اختر طريقة تسجيل الدخول الخاصة بك لقبول الدعوة.",
+    "inviteTitle": "قبول دعوة الشركة",
+    "newCompanySubtitle": "سجل شركة جديدة واختبر Customermates مجاناً لمدة 7 أيام. لا حاجة لبطاقة ائتمان.",
+    "or": "أو",
+    "passwordConfirmLabel": "تأكيد كلمة المرور",
+    "passwordLabel": "كلمة المرور",
+    "signUpCta": "إنشاء حساب",
+    "subtitleSanatize": "أنشئ حسابك للبدء.",
+    "switchToSignIn": "لديك حساب بالفعل؟ <signInLink>تسجيل الدخول</signInLink>",
+    "title": "إنشاء حساب Customermates"
+  },
+  "subscription": {
+    "currentPeriodEnd": "تنتهي الفترة الحالية",
+    "manageWithLemonSqueezy": "إدارة مع Lemon Squeezy",
+    "plan": "الخطة",
+    "prorationSubtitle": "سيتم إضافة التسوية النسبية للمقاعد النشطة إلى فاتورتك التالية",
+    "quantity": "المقاعد النشطة",
+    "refreshSuccess": "تم تحديث الاشتراك بنجاح",
+    "status": {
+      "active": "نشط",
+      "cancelled": "ملغى",
+      "expired": "منتهي الصلاحية",
+      "pastDue": "متأخر السداد",
+      "trial": "نسخة تجريبية",
+      "trialDaysLeft": "نسخة تجريبية · {days, plural, zero {تنتهي اليوم} one {بقي يوم واحد} two {بقي يومان} few {بقي # أيام} many {بقي # يوماً} other {بقي # يوم}}",
+      "trialExpired": "انتهت النسخة التجريبية",
+      "unPaid": "غير مدفوع"
+    },
+    "subscribeWithLemonSqueezy": "الاشتراك مع Lemon Squeezy",
+    "title": "الاشتراك الحالي",
+    "trialEnds": "تنتهي النسخة التجريبية"
+  },
+  "SubscriptionExpiredView": {
+    "contactSupportCta": "اتصل بالدعم",
+    "description": "لقد انتهت الفترة التجريبية الخاصة بك وشركتك غير مشتركة حالياً. يرجى الاشتراك للاستمرار في استخدام Customermates، أو الاتصال بفريق الدعم لدينا إذا كان لديك أي أسئلة.",
+    "subscribeCta": "اشترك",
+    "subtitle": "انتهت صلاحية نسختك التجريبية",
+    "supportEmailSubject": "استفسار حول الاشتراك",
+    "title": "الاشتراك مطلوب"
+  },
+  "SubscriptionInactivationNotice": {
+    "body": "حسابك غير نشط الآن لأن اشتراكك كان غير مدفوع أو منتهي الصلاحية لأكثر من 3 أيام. إذا كنت ترغب في الاستمرار، يمكنني مساعدتك في استعادة الوصول بسرعة.",
+    "cta": "تواصل معي",
+    "dismiss": "إذا وصلتك هذه الرسالة في وقت مزدحم، فقط رد عندما تكون مستعداً وسأساعدك في الخطوات التالية.",
+    "greeting": "مرحباً {firstName}،",
+    "scheduleFallback": "إذا لم يعمل الزر، يمكنك نسخ هذا الرابط ولصقه في متصفحك: ",
+    "signoff": "مع أطيب التحيات،\nبن",
+    "subject": "حسابك غير نشط - يمكننا مساعدتك في استعادة الوصول",
+    "title": "تم إلغاء تنشيط الاشتراك"
+  },
+  "TaskModal": {
+    "title": "المهمة"
+  },
+  "TasksCard": {
+    "systemTaskTooltip": "هذه مهمة نظامية لا يمكن حذفها يدوياً. افتح المهمة لمزيد من المعلومات.",
+    "title": "المهام"
+  },
+  "TodoCard": {
+    "submitter": {
+      "label": "أدخل مهمة"
+    }
+  },
+  "TrialExpiredOffer": {
+    "body": "لقد انتهت نسختك التجريبية مؤخراً، ولكن يسعدني مساعدتك في الحصول على قيمة حقيقية من Customermates. إذا كنت ترغب في ذلك، يمكنني تمديد نسختك التجريبية وشرح الإعداد معك.",
+    "cta": "تواصل معي",
+    "greeting": "مرحباً {firstName}،",
+    "scheduleFallback": "إذا لم يعمل الزر، يمكنك نسخ هذا الرابط ولصقه في متصفحك: ",
+    "signoff": "مع أطيب التحيات،\nبن",
+    "subject": "هل تحتاج إلى مزيد من الوقت؟ دعنا نستمر معاً",
+    "title": "عرض تمديد النسخة التجريبية"
+  },
+  "TrialInactivationNotice": {
+    "body": "حسابك غير نشط الآن لأن نسختك التجريبية انتهت منذ أكثر من 6 أيام. إذا كنت لا تزال ترغب في الاستمرار، يمكنني مساعدتك في إعادة التنشيط بسرعة وتوجيهك خلال الخطوات التالية.",
+    "cta": "تواصل معي",
+    "dismiss": "إذا وصلتك هذه الرسالة في وقت مزدحم، لا مشكلة. يمكنك العودة في أي وقت وسأساعدك شخصياً.",
+    "greeting": "مرحباً {firstName}،",
+    "scheduleFallback": "إذا لم يعمل الزر، يمكنك نسخ هذا الرابط ولصقه في متصفحك: ",
+    "signoff": "مع أطيب التحيات،\nبن",
+    "subject": "حسابك غير نشط - يمكننا مساعدتك في إعادة التشغيل",
+    "title": "تم إلغاء تنشيط الحساب"
+  },
+  "TrialInactivationReminder": {
+    "body": "لقد انتهت نسختك التجريبية منذ بضعة أيام، وسيصبح حسابك غير نشط خلال 3 أيام. إذا كنت ترغب في ذلك، يمكنني مساعدتك بسرعة في إنهاء الإعداد والحفاظ على كل شيء نشطاً.",
+    "cta": "تواصل معي",
+    "dismiss": "إذا لم تعد بحاجة إلى حسابك، لا يلزم اتخاذ أي إجراء.",
+    "greeting": "مرحباً {firstName}،",
+    "scheduleFallback": "إذا لم يعمل الزر، يمكنك نسخ هذا الرابط ولصقه في متصفحك: ",
+    "signoff": "مع أطيب التحيات،\nبن",
+    "subject": "3 أيام متبقية قبل أن يصبح حسابك غير نشط",
+    "title": "تذكير بإلغاء تنشيط النسخة التجريبية"
+  },
+  "TrialWelcome": {
+    "body": "من الرائع وجودك هنا. أنا بن، مؤسس Customermates، ويسعدني مساعدتك في البدء بسرعة وجعل خطوات الإعداد الأولى سهلة.",
+    "dismiss": "إذا كان لديك أي أسئلة أو ترغب في شرح شخصي، فقط رد على هذه الرسالة الإلكترونية — فهي تصل مباشرة إلى صندوق الوارد الخاص بي.",
+    "greeting": "مرحباً {firstName}،",
+    "signoff": "مع أطيب التحيات،\nبن",
+    "subject": "مرحباً بك في Customermates",
+    "title": "مرحباً بك في نسختك التجريبية"
+  },
+  "UserAvatar": {
+    "company": "شركتي",
+    "darkMode": "الوضع المظلم",
+    "documentation": "التوثيق",
+    "home": "الصفحة الرئيسية",
+    "lightMode": "الوضع الفاتح",
+    "profile": "ملفي الشخصي",
+    "settings": "الإعدادات",
+    "signOut": "تسجيل الخروج",
+    "tasks": "المهام",
+    "theme": "السمة"
+  },
+  "UserInterfaceFeatures": {
+    "features": {
+      "instantUse": {
+        "description": "بدء مباشر بدون إعداد أو تدريب.",
+        "title": "استخدام فوري"
+      },
+      "mobileOptimization": {
+        "description": "عرض محسّن على الهواتف الذكية.",
+        "title": "تحسين للهواتف المحمولة"
+      },
+      "userInterface": {
+        "description": "تنقل مبسط ومنظم بوضوح.",
+        "title": "واجهة المستخدم"
+      }
+    },
+    "subtitle": "قابلية الاستخدام، الهيكل، الاتساق",
+    "title": "واجهة المستخدم"
+  },
+  "UsersCard": {
+    "statusSelect": "اختر حالة المستخدم",
+    "title": "إدارة المستخدمين"
+  },
+  "UserSettingsForm": {
+    "displayLanguage": "لغة العرض",
+    "displayLanguageHint": "تتحكم في لغة واجهة المستخدم — التسميات، الأزرار، إلخ.",
+    "formattingLocale": "لغة التنسيق",
+    "formattingLocaleHint": "تتحكم في كيفية تنسيق الأرقام والتواريخ والعملات.",
+    "title": "الإعدادات"
+  },
+  "VerifyEmail": {
+    "cta": "توثيق البريد الإلكتروني",
+    "fallback": "إذا لم يعمل الزر أعلاه، يمكنك نسخ هذا الرابط ولصقه في متصفحك: ",
+    "intro": "قم بتأكيد بريدك الإلكتروني للمتابعة.",
+    "securityNotice": "إذا لم تكن قد بدأت هذا الطلب، يمكنك تجاهل هذه الرسالة وحذفها بأمان.",
+    "subject": "تحقق من بريدك الإلكتروني"
+  },
+  "VerifyEmailCard": {
+    "body": "لقد أرسلنا إليك رسالة توثيق عبر البريد الإلكتروني. يرجى التحقق من صندوق الوارد الخاص بك والنقر على الرابط لتوثيق عنوان بريدك الإلكتروني.",
+    "ctaLabel": "إعادة إرسال بريد التوثيق",
+    "resendSuccess": "تم إرسال بريد التوثيق بنجاح.",
+    "subtitle": "قم بتوثيق عنوان بريدك الإلكتروني للمتابعة.",
+    "title": "توثيق البريد الإلكتروني"
+  },
+  "WebhookDeliveriesCard": {
+    "title": "عمليات التسليم الأخيرة"
+  },
+  "WebhookDeliveryModal": {
+    "createdAt": "تم الإنشاء في",
+    "deliveryStatus": {
+      "failed": "فشل",
+      "pending": "قيد الانتظار",
+      "processing": "جاري الإرسال",
+      "success": "تم التسليم"
+    },
+    "entity": "العنصر",
+    "event": "الحدث",
+    "failed": "فشل",
+    "requestBody": "نص الطلب",
+    "resend": "إعادة الإرسال",
+    "responseMessage": "رسالة الاستجابة",
+    "statusCode": "رمز الحالة",
+    "success": "نجاح",
+    "title": "تفاصيل الحدث",
+    "url": "الرابط"
+  },
+  "WebhookModal": {
+    "disabled": "معطل",
+    "enabled": "مفعل",
+    "eventsLabel": "الأحداث",
+    "secretDescription": "مفتاح سري اختياري يستخدم لإنشاء توقيع HMAC-SHA256 يتم إرساله في رأس X-Webhook-Signature. للتحقق، قم بتجزئة نص الطلب بهذا المفتاح السري باستخدام HMAC-SHA256 وقارنه بقيمة الرأس.",
+    "title": "Webhook",
+    "urlDescription": "رابط نقطة النهاية حيث سيتم إرسال أحداث webhook عبر طلبات POST."
+  },
+  "WebhooksCard": {
+    "title": "Webhooks"
+  }
+}
